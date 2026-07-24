@@ -1,0 +1,22 @@
+# Add your words here
+
+python
+variable
+function
+string
+integer
+boolean
+loop
+condition
+argument
+parameter
+module
+import
+object
+method
+class
+inherit
+iterate
+syntax
+debug
+algorithm
